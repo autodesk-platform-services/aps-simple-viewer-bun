@@ -1,0 +1,18 @@
+{
+  "name": "aps-simple-viewer-bun",
+  "version": "0.0.1",
+  "description": "Autodesk Platform Services simple viewer built with Bun",
+  "type": "module",
+  "scripts": {
+    "start": "bun server.ts"
+  },
+  "dependencies": {
+    "@aps_sdk/authentication": "^1.0.0",
+    "@aps_sdk/model-derivative": "^1.0.0",
+    "@aps_sdk/oss": "^1.0.1"
+  },
+  "devDependencies": {
+    "@types/forge-viewer": "^7.48.0",
+    "bun-types": "latest"
+  }
+}
